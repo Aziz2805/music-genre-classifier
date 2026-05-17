@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Data files
+*.npy
+*.csv
+*.json
+*.parquet
+
+# Dataset folder
+music-genre-classification-from-mel-spectrograms-dl4cv/
+
+# Virtual environments
+.venv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Kaggle
+*.zip
+kaggle.json
