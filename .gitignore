@@ -17,6 +17,7 @@ music-genre-classification-from-mel-spectrograms-dl4cv/
 
 # Virtual environments
 .venv
+env
 
 # Jupyter
 .ipynb_checkpoints/
